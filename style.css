@@ -1,4 +1,4 @@
-@font-face {
+  @font-face {
     font-family: "Comic Jungle";
     src: url("/fonts/ComicJungle-j9R3v.ttf");
   }
@@ -6,159 +6,211 @@
     font-family: "Comic Jungle Extrude";
     src: url("/fonts/ComicJungleExtrude-G36Ya.ttf");
   }
-h1 {
-    position: fixed;
-    left: 500px;
-    top: 100px;
-    width: 730px;
-    height: 200px;
+
+  .info-page {
+    box-sizing: border-box;
+    min-height: 100vh;
+    padding: 8vh 5vw;
+    margin: 0;
+    margin-top: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: rgba(255, 247, 154, 0.65);
+  }
+  .info-page h1 {
+    position: static;
+    width: auto;
+    height: auto;
+    padding: 15px;
+    box-sizing: border-box;
+    text-align: center;
+    font-size: clamp(2rem, 7vw, 5rem);
+    background-color: rgba(59, 192, 219, 0.6);
+  }
+  .info-page p {
+    width: min(100%, 700px);
+    text-align: center;
+    font-size: clamp(1.25rem, 2.5vw, 1.8rem);
+    background-color: rgba(59, 192, 219, 0.6);
+  }
+  .info-page ul, ol, li {
+    list-style-position: inside;
+    width: min(100%, 700px);
+    font-size: clamp(1.15rem, 2.5vw, 1.5rem);
+  }
+  .info-page img {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+  }
+  .home-link {
+    background-color: rgba(0, 112, 135, 1);
+    padding: 20px;
+    font-size: 20px;
+    color: rgba(230, 255, 158, 1);
+    border-radius: 50px;
+    font-family: sans-serif;
+  }
+
+  .title-box {
+    box-sizing: border-box;
+    width: auto;
+    max-width: 760px;
+    height: auto;
+    max-height: 200px;
+    margin: 100px auto 0;
+    padding: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
     background-color: rgba(236, 202, 139, 0.734);
     border-radius: 50px;
   }
-  h2 {
-    position: fixed;
-    left: 520px;
-    top: 100px;
-    font-size: 80px;
+  .title-text { 
+    margin: 0;
+    text-align: center;
+    white-space: wrap;
+    font-size: clamp(4rem, 4vw, 6rem);
+    line-height: 1;
     color: rgb(98, 79, 55);
     font-family: "Comic Jungle Extrude", sans-serif;
   }
-  h3 {
+  .descrip-box {
+    box-sizing: border-box;
+    padding: 35px;
+    width: auto;
+    max-width: 720px;
+    height: auto;
+    max-height: 200px;
+    margin: 100px auto 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(236, 202, 139, 0.734);
+    border-radius: 50px;
+  }
+  .descrip-text { 
+    margin: 0;
+    text-align: center;
+    font-size: clamp(2rem, 7vw, 3rem);
+    line-height: 1;
+    color: rgb(98, 79, 55);
+    font-family: "Comic Jungle Extrude", sans-serif;
+  }
+
+  h3, h4, h5, h6, h7 {
     position: fixed;
+    font-size: 50px;
+    font-family: "Comic Jungle Extrude", sans-serif;
+    color: rgba(230, 255, 158, 1);
+    background-color: rgba(0, 112, 135, 1);
+    border-radius: 50px;
+    padding: 25px;
+  }
+  h3 {
+    text-align: left;
     left: 150px;
     top: 100px;
-    font-size: 50px;
-    color: #c4c382;
-    font-family: "Comic Jungle Extrude", sans-serif;
-
   }
   h4 {
-    position: fixed;
-    left: 1075px;
+    right: 5vw;
     top: 125px;
-    font-size: 50px;
-    color: #c4c382;
-    font-family: "Comic Jungle Extrude", sans-serif;
-
+    left: auto;
+    margin: 0;
+    text-align: right;
   }
   h5 {
-    position: fixed;
+    text-align: left;
     left:230px;
     top: 25px;
-    font-size: 50px;
-    color: #c4c382;
-    font-family: "Comic Jungle Extrude", sans-serif;
   }
   h6 {
-    position: fixed;
-    left: 1185px;
+    right: 5vw;
     top: 30px;
-    font-size: 50px;
-    color: #c4c382;
-    font-family: "Comic Jungle Extrude", sans-serif;
-
+    left: auto;
+    margin: 0;
+    text-align: right;
   }
   h7 {
-    position: fixed;
+    text-align: left;
     left: 100px;
     top: 150px;
-    font-size: 50px;
-    color: #c4c382;
-    font-family: "Comic Jungle Extrude", sans-serif;
-
   }
-div1{
+
+
+  div1, div2, div3, div4, div5 {
     position: fixed;
+    width: 600px;
+    height: 500px;
+    background-color: rgba(236, 202, 139, 0.734);
+    border-radius: 50px;
+  }
+
+  div1{
     left: 50px;
     top: 120px;
-    width: 600px;
-    height: 500px;
-    background-color: rgba(236, 202, 139, 0.734);
-    border-radius: 50px;
-
-}
-div2{
-    position: fixed;
+  }
+  div2{
     left: 1000px;
     top: 150px;
-    width: 600px;
-    height: 500px;
-    background-color: rgba(236, 202, 139, 0.734);
-    border-radius: 50px;
-
-}
-
-div3{
-    position: fixed;
+  }
+  div3{
     left: 50px;
     top: 75px;
-    width: 600px;
-    height: 500px;
-    background-color: rgba(236, 202, 139, 0.734);
-    border-radius: 50px;
-
-}
-div4{
-    position: fixed;
+  }
+  div4{
     left: 1000px;
     top: 110px;
-    width: 600px;
-    height: 500px;
-    background-color: rgba(236, 202, 139, 0.734);
-    border-radius: 50px;
-
-}
-
-div5{
-    position: fixed;
+  }
+  div5{
     left: 50px;
     top: 130px;
     width: 700px;
     height: 500px;
-    background-color: rgba(236, 202, 139, 0.734);
-    border-radius: 50px;
+  }
 
-}
+  .fire-salamander,
+  .Rough-Skinned-Newt,
+  .axolotl,
+  .japanese-giant-salamander,
+  .mudpuppy {
+    position: absolute;
+    max-width: 600px;
+    height: auto;
+  }
 
-.fire-salamander {
-    position:absolute;
-    left:  -1000px;
+  .fire-salamander {
+    left: 5%;
     top: 250px;
     width: 500px;
-    margin-left: 60%;
+    margin-left: 0;
   }
 
   .Rough-Skinned-Newt{
-    position:absolute;
-    left: -75px;
+    right: 5%;
     top: 250px;
     width: 600px;
-    margin-left: 60%;
   }
 
   .axolotl{
-    position:absolute;
-    left: -975px;
+    left: 5%;
     top: 75px;
     width: 500px;
-    margin-left: 60%;
+    margin-left: 0;
   }
 
   .mudpuppy{
-    position:absolute;
-    left: -75px;
-    top: 75px;
+    right: 5%;
+    top: 125px;
     width: 600px;
-    margin-left: 60%;
   }
 
   .japanese-giant-salamander{
-    position:absolute;
-    left: -950px;
-    top: 125px;
+    left: 5%;
+    top: 200px;
     width: 500px;
-    margin-left: 60%;
-
+    margin-left: 0;
   }
 
   .salamander-link {

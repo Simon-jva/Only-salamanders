@@ -96,6 +96,23 @@
   .dropdown:hover .dropdown-content {
     display: block;
   }
+
+  .signup-content {
+    padding: 12px;
+    min-width: 250px;
+  }
+  .signup-content form {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .signup-content input {
+    padding: 8px;
+  }
+  .submit-btn:hover {
+    background-color: rgba(0, 195, 235, 0.8);
+  }
+
   
   .info-page {
     box-sizing: border-box;

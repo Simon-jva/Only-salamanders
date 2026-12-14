@@ -1,4 +1,4 @@
-import React, { useEffect } from "react"; // TRACKING: added useEffect
+import React, { useEffect, useState } from "react"; // TRACKING: added useEffect
 import { createRoot } from "react-dom/client";
 import { Parallax, ParallaxLayer } from "@react-spring/parallax";
 import mangrove from "./mangrove.jpg";
@@ -127,6 +127,23 @@ function Home() {
 
 function BasicFacts() {
   useTimeOnPage("basic"); // TRACKING
+
+  const [email, setEmail] = useState("");
+  const [error, setError] = useState("");
+  const [submitted, setSubmitted] = useState(false);
+
+  function handleSignup(event) {
+    event.preventDefault();
+
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.trim())) {
+      setError("Enter a valid email address.");
+      setSubmitted(false);
+      return;
+    }
+
+    setError("");
+    setSubmitted(true);
+  }
   return (
     <div className="info-page">
       <div class="navbar">
@@ -143,6 +160,32 @@ function BasicFacts() {
           </div>
         </div>
         <b><Link to="/home">HOME</Link></b>
+        <div className="dropdown signup-dropdown">        
+          <button className="dropbtn signup-btn" type="button">SIGN UP FOR EMAILS</button>
+          <div className="dropdown-content signup-content">
+            {submitted ? (
+              <div role="status">
+                <p>Welcome!</p>
+                <p>You have signed up for Only Salamanders blog emails!</p>
+              </div>
+            ) : (
+              <form onSubmit={handleSignup} noValidate>
+                <label htmlFor="signup-email">Enter a valid email address:</label>
+                <input
+                  id="signup-email"
+                  type="email"
+                  value={email}
+                  onChange={(event) => {
+                    setEmail(event.target.value);
+                    setError("");
+                  }}
+                />
+                {error && <p role="alert">{error}</p>}
+                <button type="submit" className="submit-btn">Submit</button>
+              </form>
+            )}
+          </div>
+        </div>
       </div>
       <h1>Basic Salamander Information</h1>
       <p>
@@ -198,6 +241,23 @@ function BasicFacts() {
 
 function FireSalamanderPage() {
   useTimeOnPage("fire"); // TRACKING
+
+  const [email, setEmail] = useState("");
+  const [error, setError] = useState("");
+  const [submitted, setSubmitted] = useState(false);
+
+  function handleSignup(event) {
+    event.preventDefault();
+
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.trim())) {
+      setError("Enter a valid email address.");
+      setSubmitted(false);
+      return;
+    }
+
+    setError("");
+    setSubmitted(true);
+  }
   return (
     <div className="info-page">
       <div class="navbar">
@@ -214,6 +274,32 @@ function FireSalamanderPage() {
           </div>
         </div>
         <b><Link to="/home">HOME</Link></b>
+        <div className="dropdown signup-dropdown">        
+          <button className="dropbtn" type="button">SIGN UP FOR EMAILS</button>
+          <div className="dropdown-content signup-content">
+            {submitted ? (
+              <div role="status">
+                <p>Welcome!</p>
+                <p>You have signed up for Only Salamanders blog emails!</p>
+              </div>
+            ) : (
+              <form onSubmit={handleSignup} noValidate>
+                <label htmlFor="signup-email">Enter a valid email address:</label>
+                <input
+                  id="signup-email"
+                  type="email"
+                  value={email}
+                  onChange={(event) => {
+                    setEmail(event.target.value);
+                    setError("");
+                  }}
+                />
+                {error && <p role="alert">{error}</p>}
+                <button type="submit" className="submit-btn">Submit</button>
+              </form>
+            )}
+          </div>
+        </div>
       </div>
       <h1>Fire Salamander</h1>
       <p>
@@ -254,6 +340,23 @@ function FireSalamanderPage() {
 
 function RoughSkinnedNewtPage() {
   useTimeOnPage("rough-skinned"); // TRACKING
+
+  const [email, setEmail] = useState("");
+  const [error, setError] = useState("");
+  const [submitted, setSubmitted] = useState(false);
+
+  function handleSignup(event) {
+    event.preventDefault();
+
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.trim())) {
+      setError("Enter a valid email address.");
+      setSubmitted(false);
+      return;
+    }
+
+    setError("");
+    setSubmitted(true);
+  }
   return (
     
     <div className="info-page">
@@ -271,6 +374,32 @@ function RoughSkinnedNewtPage() {
           </div>
         </div>
         <b><Link to="/home">HOME</Link></b>
+        <div className="dropdown signup-dropdown">        
+          <button className="dropbtn" type="button">SIGN UP FOR EMAILS</button>
+          <div className="dropdown-content signup-content">
+            {submitted ? (
+              <div role="status">
+                <p>Welcome!</p>
+                <p>You have signed up for Only Salamanders blog emails!</p>
+              </div>
+            ) : (
+              <form onSubmit={handleSignup} noValidate>
+                <label htmlFor="signup-email">Enter a valid email address:</label>
+                <input
+                  id="signup-email"
+                  type="email"
+                  value={email}
+                  onChange={(event) => {
+                    setEmail(event.target.value);
+                    setError("");
+                  }}
+                />
+                {error && <p role="alert">{error}</p>}
+                <button type="submit" className="submit-btn">Submit</button>
+              </form>
+            )}
+          </div>
+        </div>
       </div>
       <h1>Rough-skinned newt</h1>
       <p>
@@ -302,6 +431,23 @@ function RoughSkinnedNewtPage() {
 
 function AxolotlPage() {
   useTimeOnPage("axolotl"); // TRACKING
+
+  const [email, setEmail] = useState("");
+  const [error, setError] = useState("");
+  const [submitted, setSubmitted] = useState(false);
+
+  function handleSignup(event) {
+    event.preventDefault();
+
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.trim())) {
+      setError("Enter a valid email address.");
+      setSubmitted(false);
+      return;
+    }
+
+    setError("");
+    setSubmitted(true);
+  }
   return (
     <div className="info-page">
       <div class="navbar">
@@ -318,6 +464,32 @@ function AxolotlPage() {
           </div>
         </div>
         <b><Link to="/home">HOME</Link></b>
+        <div className="dropdown signup-dropdown">        
+          <button className="dropbtn" type="button">SIGN UP FOR EMAILS</button>
+          <div className="dropdown-content signup-content">
+            {submitted ? (
+              <div role="status">
+                <p>Welcome!</p>
+                <p>You have signed up for Only Salamanders blog emails!</p>
+              </div>
+            ) : (
+              <form onSubmit={handleSignup} noValidate>
+                <label htmlFor="signup-email">Enter a valid email address:</label>
+                <input
+                  id="signup-email"
+                  type="email"
+                  value={email}
+                  onChange={(event) => {
+                    setEmail(event.target.value);
+                    setError("");
+                  }}
+                />
+                {error && <p role="alert">{error}</p>}
+                <button type="submit" className="submit-btn">Submit</button>
+              </form>
+            )}
+          </div>
+        </div>
       </div>
       <h1>Axolotl</h1>
       <p>
@@ -352,6 +524,23 @@ function AxolotlPage() {
 
 function MudPage() {
   useTimeOnPage("mudpuppy"); // TRACKING
+
+  const [email, setEmail] = useState("");
+  const [error, setError] = useState("");
+  const [submitted, setSubmitted] = useState(false);
+
+  function handleSignup(event) {
+    event.preventDefault();
+
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.trim())) {
+      setError("Enter a valid email address.");
+      setSubmitted(false);
+      return;
+    }
+
+    setError("");
+    setSubmitted(true);
+  }
   return (
     <div className="info-page">
       <div class="navbar">
@@ -368,6 +557,32 @@ function MudPage() {
           </div>
         </div>
         <b><Link to="/home">HOME</Link></b>
+        <div className="dropdown signup-dropdown">        
+          <button className="dropbtn" type="button">SIGN UP FOR EMAILS</button>
+          <div className="dropdown-content signup-content">
+            {submitted ? (
+              <div role="status">
+                <p>Welcome!</p>
+                <p>You have signed up for Only Salamanders blog emails!</p>
+              </div>
+            ) : (
+              <form onSubmit={handleSignup} noValidate>
+                <label htmlFor="signup-email">Enter a valid email address:</label>
+                <input
+                  id="signup-email"
+                  type="email"
+                  value={email}
+                  onChange={(event) => {
+                    setEmail(event.target.value);
+                    setError("");
+                  }}
+                />
+                {error && <p role="alert">{error}</p>}
+                <button type="submit" className="submit-btn">Submit</button>
+              </form>
+            )}
+          </div>
+        </div>
       </div>
       <h1>Mudpuppy</h1>
       <p>
@@ -401,6 +616,23 @@ function MudPage() {
 
 function GiantPage() {
   useTimeOnPage("japanese-giant"); // TRACKING
+
+  const [email, setEmail] = useState("");
+  const [error, setError] = useState("");
+  const [submitted, setSubmitted] = useState(false);
+
+  function handleSignup(event) {
+    event.preventDefault();
+
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.trim())) {
+      setError("Enter a valid email address.");
+      setSubmitted(false);
+      return;
+    }
+
+    setError("");
+    setSubmitted(true);
+  }
   return (
     <div className="info-page">
       <div class="navbar">
@@ -417,6 +649,32 @@ function GiantPage() {
           </div>
         </div>
         <b><Link to="/home">HOME</Link></b>
+        <div className="dropdown signup-dropdown">        
+          <button className="dropbtn" type="button">SIGN UP FOR EMAILS</button>
+          <div className="dropdown-content signup-content">
+            {submitted ? (
+              <div role="status">
+                <p>Welcome!</p>
+                <p>You have signed up for Only Salamanders blog emails!</p>
+              </div>
+            ) : (
+              <form onSubmit={handleSignup} noValidate>
+                <label htmlFor="signup-email">Enter a valid email address:</label>
+                <input
+                  id="signup-email"
+                  type="email"
+                  value={email}
+                  onChange={(event) => {
+                    setEmail(event.target.value);
+                    setError("");
+                  }}
+                />
+                {error && <p role="alert">{error}</p>}
+                <button type="submit" className="submit-btn">Submit</button>
+              </form>
+            )}
+          </div>
+        </div>
       </div>
       <h1>Japanese giant salamander</h1>
       <p>

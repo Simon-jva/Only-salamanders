@@ -192,7 +192,7 @@ function BasicFacts() {
         Many people confuse salamanders with lizards, but despite looking similar to one another, they are actually two separate types of species. 
         The main difference between them is that <b>salamanders are amphibians</b> while lizards are reptiles. 
       </p>
-      <img src="/salamanders/Lizard-vs-Salamander.png" alt="Lizard vs Salamander"/>
+      <img src="/salamanders/Lizard-vs-Salamander.png" alt="lizard-vs-salamander photo"/>
       <p>
         Because of their appearances, salamanders can be described as the amphibian equivalent of lizards. 
         To distinguish them visually, amphibians have moist and scaleless skin, 
@@ -307,7 +307,7 @@ function FireSalamanderPage() {
         that can secrete toxins from its glands. Even if only some salamanders are toxic, 
         there are other toxic salamanders as well, such as the <b><Link to="/rough">rough-skinned newt</Link></b>.
       </p>
-      <img src="/salamanders/fire-info.png" alt="Fire Salamander"/>
+      <img src="/salamanders/fire-info.png" alt="fire salamander info page photo"/>
       <h8>Fire Salamander - Photo: Marek R. Swadzba/Shutterstock </h8>
       <p>
         Its appearance is most often black with 
@@ -407,7 +407,7 @@ function RoughSkinnedNewtPage() {
         Glands in the skin produce toxins that releases when disturbed by touch, or the newt getting eaten.
         Another toxic type of salamander is the <b><Link to="/fire">fire salamander</Link></b>. 
       </p>
-      <img src="/salamanders/rough-info.png" alt="Rough Skinned Newt"/>
+      <img src="/salamanders/rough-info.png" alt="rough skinned info page photo"/>
       <h8>Rough-skinned newt (Taricha granulosa) | Photo by John Clare via Flickr</h8>
       <p>
         Its appearance is usually a brown-black back, with a yellow to orange-red belly.
@@ -416,14 +416,16 @@ function RoughSkinnedNewtPage() {
       </p>
       <h2><b>Bonus Information</b></h2>
       <ul>
-        <li></li>
-        <li></li>
-        <li></li>
+        <li>They are prey to garter snakes, but these predator snakes evovled to resist toxins from the newt.</li>
+        <li>Their poison can be fatal to humans, and it is most dangerous if swallowed.</li>
+        <li>This species is believed to be the most toxic newt, even if it is not the most toxic salamander
+          (all newts are salamanders, but not all salamanders are newts).</li>
       </ul>
       <h2><b>Links to Other Websites</b></h2>
       <ol>
         <li><a href="https://en.wikipedia.org/wiki/Rough-skinned_newt">Wikipedia - Rough-skinned newt</a></li>
         <li><a href="https://www.oregonencyclopedia.org/articles/rough_skinned_newt/">Oregon Encyclopedia - Rough-skinned newt</a></li>
+        <li><a href="https://www.animalspot.net/rough-skinned-newt.html">Animal Spot - Rough Skinned Newt</a></li>
       </ol>
     </div>
   );
@@ -495,10 +497,11 @@ function AxolotlPage() {
       <p>
         The <b>axolotl</b> (ambystoma mexicanum) is a type of mole salamander. 
         Adult axolotls are fully aquatic, living in natural water or aquariums, 
-        and having external gills to breathe underwater. Aside from the axolotl, 
-        another fully aquatic salamander is the <b><Link to="/mud">mudpuppy</Link></b>.
+        and breathing with their external gills. 
+        Aside from axolotl, two other fully aquatic salamanders are 
+        the <b><Link to="/mud">mudpuppy</Link></b> and <b><Link to="/giant">Japanese giant salamander</Link></b>.
       </p>
-      <img src="/salamanders/axolotl-info.png" alt="axolotl"/>
+      <img src="/salamanders/axolotl-info.png" alt="axolotl info page photo"/>
       <h8>Source: San Diego Zoo</h8>
       <p>
         In the past, they used to mostly occupy wetlands and lakes of Mexico.
@@ -586,13 +589,14 @@ function MudPage() {
       </div>
       <h1>Mudpuppy</h1>
       <p>
-        The <b>common mudpuppy</b> (Necturus maculosus) is an entirely aquatic salamander
-        (just like the <b><Link to="/axolotl">axolotl</Link></b>). 
-        It also retains its bushy external gills as an adult.  
+        The <b>common mudpuppy</b> (Necturus maculosus) is an entirely aquatic salamander 
+        like the <b><Link to="/axolotl">axolotl</Link></b> and <b><Link to="/giant">Japanese giant salamander</Link></b>. 
+        They are most active at night and usually stay hidden during the day.
       </p>
-      <img src="/salamanders/mud-info.png" alt="mudpuppy"/>
+      <img src="/salamanders/mud-info.png" alt="mudpuppy info page photo"/>
       <h8>Photo by Mike Graziano</h8>
       <p>
+        Same as the <b><Link to="/axolotl">axolotl</Link></b>, it also retains its bushy external gills as an adult.  
         Its appearance is a flattened body with a wide tail, square head, and short limbs.
         It has smooth, slippery skin that can vary in color depending on the individual mudpuppy.
       </p>
@@ -600,7 +604,7 @@ function MudPage() {
       <ul>
         <li>Found in North America, centered around the Great Lakes 
           (as shown below in the range map)</li>
-        <img src="/salamanders/mud-map.png" alt="mudpuppy"/>
+        <img src="/salamanders/mud-map.png" alt="mudpuppy range map"/>
         <li></li>
         <li></li>
       </ul>
@@ -678,13 +682,20 @@ function GiantPage() {
       </div>
       <h1>Japanese giant salamander</h1>
       <p>
-        The <b>Japanese giant salamander</b> is
+        The <b>Japanese giant salamander</b> (Andrias japonicus) is the second largest species of salamander in the world (behind the Chinese giant salamander). 
+        They typically grow more than 4 feet in length, but up to 5 feet at the maximum.
       </p>
-      <img src="/salamanders/japanese-giant-salamander.png" alt="japanese-giant-salamander"/>
-      <p></p>
+      <img src="/salamanders/giant-info.png" alt="japanese giant info page photo"/>
+      <h8>Source: Detroit Zoo</h8>
+      <p>
+        They are fully aquatic (just like the <b><Link to="/axolotl">axolotl</Link></b> and <b><Link to="/mud">mudpuppy</Link></b>).
+        They have really small eyes and poor eyesight, so they rely on other senses to detect their surroundings and prey.
+      </p>
       <h2><b>Bonus Information</b></h2>
       <ul>
-        <li></li>
+        <li>There are five Japanese giant salamander at the Detroit Zoo in Royal Oak, Michigan. 
+          The photo below is the exhibit for their habitat.</li>
+        <img src="/salamanders/giant-zoo.png" alt="japanese giant detroit zoo"/>
         <li></li>
         <li></li>
       </ul>
@@ -692,6 +703,8 @@ function GiantPage() {
       <ol>
         <li><a href="https://en.wikipedia.org/wiki/Japanese_giant_salamander">Wikipedia - Japanese giant salamander</a></li>
         <li><a href="https://nationalzoo.si.edu/animals/japanese-giant-salamander">Smithsonian's National Zoo - Japanese giant salamander</a></li>
+        <li><a href="https://detroitzoo.org/animal/japanese-giant-salamander/">Detroit Zoo - Japanese Giant Salamander</a></li>
+        <li><a href="https://detroitzoo.org/animal/japanese-giant-salamander/">Detroit Zoo Salamander Exhibit</a></li>
       </ol>
     </div>
   );
